@@ -56,7 +56,7 @@
 }
 
 .projects h2{
-    font-size: 0.9rem;
+    font-size: 1.1rem;
     font-weight: 600;
     margin-bottom: 1rem;
 }
@@ -124,8 +124,8 @@
     overflow-wrap: break-word;
 }
 
-.project-meta { /* added */
-  font-size: 0.9rem;
+.project-meta p { /* added */
+  font-size: 0.85rem;
 }
 
 .project-links {
