@@ -50,8 +50,14 @@
 
 
 .projects h1{
-    font-size: 1rem;
+    font-size: 1.1rem;
     font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.projects h2{
+    font-size: 0.9rem;
+    font-weight: 600;
     margin-bottom: 1rem;
 }
 
@@ -65,10 +71,6 @@
   padding: 0 1.5rem;
 } */
 
-.projects h2 {
-  padding-bottom: 1rem; 
-  font-size: 0.9rem;
-}
 
 .project-desc {
   font-size: 0.7rem;
@@ -78,7 +80,7 @@
 
 .project-links a {
   margin-right: 16px;
-  font-size: 14px;
+  font-size: 0.6rem;
   text-decoration: none;
   border-bottom: 1px solid transparent;
 }
