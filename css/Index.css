@@ -55,7 +55,7 @@
     margin-bottom: 1rem;
 }
 
-.projects {
+/* .projects {
     /* margin-left: 10vw;
     margin-right: 10vw;
     margin-top: 10vw; */
@@ -63,7 +63,7 @@
   max-width: 1000px;
   margin: 4rem auto;
   padding: 0 1.5rem;
-}
+} */
 
 .projects h2 {
   padding-bottom: 1rem; 
@@ -117,7 +117,9 @@
 }
 
 .project-text {
-  flex: 1; 
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: break-word;
 }
 
 .project-meta { /* added */
@@ -172,10 +174,19 @@
   border: 1px solid #111;
 }
 
-.about-me {
+/* .about-me {
   max-width: 1000px;
   margin: 4rem auto;
   padding: 0 1.5rem;
+} */
+
+.about-me,
+.projects {
+    width: 100%;
+    max-width: 1000px;
+    margin: 4rem auto;
+    padding: 0 1.5rem;
+    box-sizing: border-box;
 }
 
 .about-container {
