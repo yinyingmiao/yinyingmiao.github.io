@@ -25,12 +25,11 @@
   # pdf: " "
   # doi: " "
 
-- year: 2026
-  venue: "Work-in-Progress in submission"
-  order: 2
-  title: "PhySo: Fostering Shared Awareness of Office Noise through Data Physicalization"
+- year: 2027
+  venue: "TEI 2027 Work-in-Progress (accepted)"
+  title: "PhySo: Attending Temporality and Peripherality Qualities in Data Physicalization"
   authors: "Yinying Miao, Hans Brombacher, Steven Houben"
-  type: "manuscript"
+  type: "publication"
   image: "assets/img/PhySo_Main.png"
   page: "/projects/physo"
   article: "https://www.4tu.nl/du/projects/un-oso/"
