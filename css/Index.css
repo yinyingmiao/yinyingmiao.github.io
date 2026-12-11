@@ -56,9 +56,13 @@
 }
 
 .projects {
-    margin-left: 10vw;
+    /* margin-left: 10vw;
     margin-right: 10vw;
-    margin-top: 10vw;
+    margin-top: 10vw; */
+
+  max-width: 1000px;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
 }
 
 .projects h2 {
