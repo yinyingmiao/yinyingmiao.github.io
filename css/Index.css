@@ -76,14 +76,6 @@
   align-items: start;
 }
 
-/* .project-item {
-  display: flex; 
-  align-items: center;
-  margin-bottom: 1.5rem; 
-  gap: 2rem; 
-  margin-bottom: 3rem;
-} */
-
 .project-venue {
   font-size: 0.95rem;
   opacity: 0.9;
@@ -265,10 +257,6 @@
   color: inherit !important;
   text-decoration: underline;
 }
-
-/* .about-contact a:hover {
-  text-decoration: underline;
-} */
 
 
 @media (max-width: 768px) { /* hero section */
