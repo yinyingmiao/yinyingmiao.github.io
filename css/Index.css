@@ -103,6 +103,11 @@
   margin-bottom: 0.5rem;
 }
 
+.myy-bold {
+  font-weight: 600;
+  color: #000;
+}
+
 .project-desc {
   font-size: 0.7rem;
   line-height: 1.6;
