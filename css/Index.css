@@ -48,20 +48,47 @@
   text-align: justify;
 }
 
+/* Selected Projects */
+.projects h1 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
 
-.project-text h2 {
+/* Publications */
+.projects h2 {
     font-size: 0.9rem;
     font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+/* Individual project titles */
+.projects .project-text h2 {
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.4;
     margin-bottom: 0.5rem;
 }
 
-.project-text .pub-year, .project-text .pub-venue {
-  font-size: 0.7rem;
-}
-
-.project-text .pub-author {
+/* Year, authors and venue */
+.project-text .pub-year,
+.project-text .pub-author,
+.project-text .pub-venue {
     font-size: 0.7rem;
     line-height: 1.5;
+}
+
+/* pub author */
+.project-text .pub-author p {
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0;
+}
+
+/* Bold author name */
+.project-text .pub-author strong {
+    font-size: inherit;
+    font-weight: 700;
 }
 
 
@@ -75,27 +102,6 @@
   font-size: 0.9rem;
   font-weight: 600;
   margin-bottom: 1rem;
-}
-
-/* .projects .project-text h2 {
-  font-size: 0.65rem;
-}
-
-.projects .project-text p {
-  font-size: 0.55rem;
-  line-height: 1.5;
-  margin: 0.2rem 0;
-} */
-
-.project-text .project-meta {
-    font-size: 0.6rem;
-    line-height: 1.5;
-    margin: 0.3rem 0;
-}
-
-
-.projects .project-text p strong {
-  font-size: inherit;
 }
 
 .project-desc {
