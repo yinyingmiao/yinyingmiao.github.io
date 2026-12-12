@@ -10,7 +10,7 @@
     <p class="project-year"> {% if project.year %}{{ project.year }}{% endif %} </p>
     <p class="project-author">   
       {% if project.authors %} 
-      {{ project.authors | replace: "Yinying Miao", "<strong>Yinying Miao</strong>" | markdownify }}
+      {{ project.authors | escape | replace: "Yinying Miao", "<strong>Yinying Miao</strong>"}}
       {% endif %} 
     </p>
     <p class="project-venue">
