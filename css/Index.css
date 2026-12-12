@@ -61,10 +61,13 @@
 
 .projects h1.section-title{
   font-size: 1.5rem;
+  margin-bottom: 1rem;
 }
 
 .projects h2{
   font-size: 1.2rem;
+  margin-top: 0.8rem;
+  margin-bottom: 1rem;
 }
 
 /* Main layout */
