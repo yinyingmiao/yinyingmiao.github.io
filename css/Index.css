@@ -71,7 +71,7 @@
 .project-item {
   display: grid;
   grid-template-columns: 320px 1fr;
-  align-items: start;
+  align-items: center;
   gap: 2rem;
   margin-bottom: 2.5rem;
 }
