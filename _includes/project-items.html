@@ -5,18 +5,29 @@
     <img src="{{ project.image }}" alt="{{ project.title }}">
   </div>
 
+
+  <div class="pub-title">
+            {{ pub.title }}
+  </div>
+  
   <div class="project-text">
     <h2>{{ project.title }}</h2>
-    <p class="project-meta"> {% if project.year %}{{ project.year }}{% endif %} </p>
-    <p class="project-meta">   
+    
+    <div class="pub-year"> 
+      {% if project.year %}{{ project.year }}{% endif %}
+    </div>
+    
+    <div class="pub-author">   
       {% if project.authors %} 
       {{ project.authors | replace: "Yinying Miao", "<strong>Yinying Miao</strong>" | markdownify }}
       {% endif %} 
- 
+    </div>
+    
+    <div class="pub-venue">
       {% if project.venue %}  
       {{ project.venue }}
-      {% endif %}
-    </p> 
+      {% endif %} 
+    </div>
     
     <!-- {% if project.article %}
       <p class="project-article">Article: {{ project.article }}</p>
@@ -24,6 +35,7 @@
     <!-- {% if project.doi %}
       <p class="project-doi">DOI: {{ project.doi }}</p>
     {% endif %} -->
+  </div>
 
     <div class="project-links">
         {% if project.doi and project.doi != "" %}
