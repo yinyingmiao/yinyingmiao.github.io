@@ -60,7 +60,7 @@
   margin-bottom: 1rem;
 }
 
-.projects .project-text h2 {
+/* .projects .project-text h2 {
   font-size: 0.65rem;
 }
 
@@ -68,10 +68,10 @@
   font-size: 0.55rem;
   line-height: 1.5;
   margin: 0.2rem 0;
-}
+} */
 
-.project-text p.project-meta {
-    font-size: 0.7rem;
+.project-text .project-meta {
+    font-size: 0.6rem;
     line-height: 1.5;
     margin: 0.3rem 0;
 }
