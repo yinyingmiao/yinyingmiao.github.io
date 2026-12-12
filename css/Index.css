@@ -61,16 +61,6 @@
     margin-bottom: 1rem;
 }
 
-/* .projects {
-    /* margin-left: 10vw;
-    margin-right: 10vw;
-    margin-top: 10vw; */
-
-  max-width: 1000px;
-  margin: 4rem auto;
-  padding: 0 1.5rem;
-} */
-
 
 .project-desc {
   font-size: 0.7rem;
@@ -124,12 +114,10 @@
     overflow-wrap: break-word;
 }
 
-.project-meta p { /* added */
-  font-size: 0.7rem;
-}
-
-.p { /* added */
-  font-size: 0.55rem;
+.project-text p.project-meta {
+    font-size: 0.7rem;
+    line-height: 1.5;
+    margin: 0.3rem 0;
 }
 
 p.pub-title {
