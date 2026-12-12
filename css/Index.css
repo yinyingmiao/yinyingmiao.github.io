@@ -59,15 +59,15 @@
   border-bottom: 1px solid #2a2a2a; */
 }
 
-.projects h1.section-title{
+#projects > h1.section-title {
   font-size: 1.5rem;
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem !important;
 }
 
-.projects h2{
+#projects > h2 {
   font-size: 1.2rem;
-  margin-top: 0.8rem;
-  margin-bottom: 1rem;
+  margin-top: 1rem !important;
+  margin-bottom: 1.5rem !important;
 }
 
 /* Main layout */
