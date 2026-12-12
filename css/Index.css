@@ -48,6 +48,23 @@
   text-align: justify;
 }
 
+
+.project-text h2 {
+    font-size: 0.7rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.project-text .pub-year, .project-text .pub-venue {
+  font-size: 0.55rem;
+}
+
+.project-text .pub-author {
+    font-size: 0.6rem;
+    line-height: 1.5;
+}
+
+
 .projects h1 {
   font-size: 1rem;
   font-weight: 700;
