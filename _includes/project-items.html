@@ -7,12 +7,13 @@
 
   <div class="project-text">
     <h2>{{ project.title }}</h2>
-    <p class="project-meta"> {% if project.year %}{{ project.year }}{% endif %} </p>
-    <p class="project-meta">   
+    <p class="project-year"> {% if project.year %}{{ project.year }}{% endif %} </p>
+    <p class="project-author">   
       {% if project.authors %} 
       {{ project.authors | replace: "Yinying Miao", "<strong>Yinying Miao</strong>" | markdownify }}
       {% endif %} 
- 
+    </p>
+    <p class="project-author">
       {% if project.venue %}  
       {{ project.venue }}
       {% endif %}
