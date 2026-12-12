@@ -48,19 +48,38 @@
   text-align: justify;
 }
 
-
-.projects h1{
-    font-size: 1.1rem;
-    font-weight: 700;
-    margin-bottom: 1rem;
+.projects h1 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
 }
 
-.projects h2{
-    font-size: 0.9rem;
-    font-weight: 600;
-    margin-bottom: 1rem;
+.projects h2 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
 }
 
+.projects .project-text h2 {
+  font-size: 0.65rem;
+}
+
+.projects .project-text p {
+  font-size: 0.55rem;
+  line-height: 1.5;
+  margin: 0.2rem 0;
+}
+
+.project-text p.project-meta {
+    font-size: 0.7rem;
+    line-height: 1.5;
+    margin: 0.3rem 0;
+}
+
+
+.projects .project-text p strong {
+  font-size: inherit;
+}
 
 .project-desc {
   font-size: 0.7rem;
@@ -100,6 +119,7 @@
   box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
 }
 
+
 .project-image img {
   width: 100%;
   height: 100%;
@@ -108,29 +128,7 @@
   border-radius: 12px;
 }
 
-.project-text {
-    flex: 1;
-    min-width: 0;
-    overflow-wrap: break-word;
-}
 
-.project-text p.project-meta {
-    font-size: 0.7rem;
-    line-height: 1.5;
-    margin: 0.3rem 0;
-}
-
-p.pub-title {
-    font-size: 0.85rem;
-}
-
-p.pub-authors {
-    font-size: 0.75rem;
-}
-
-p.pub-venue {
-    font-size: 0.65rem;
-}
 
 .project-links {
   display: flex;
