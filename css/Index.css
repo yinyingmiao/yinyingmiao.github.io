@@ -77,7 +77,7 @@
 }
 
 .project-venue {
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   opacity: 0.9;
 }
 
@@ -85,14 +85,14 @@
 .project-title {
   font-size: 1.05rem;
   font-weight: 600;
-  margin: 0.25rem 0 0.35rem 0;
+  margin: 0.1rem 0 0.1rem 0;
 }
 
 /* Authors */
 .project-authors {
   font-size: 0.9rem;
   opacity: 0.85;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.2rem;
 }
 
 .myy-bold {
