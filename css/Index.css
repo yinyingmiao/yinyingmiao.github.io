@@ -59,14 +59,6 @@
   border-bottom: 1px solid #2a2a2a; */
 }
 
-.project-title {
-  font-size: 1.4rem;
-  font-weight: 600;
-  margin-top: 0rem;
-  padding-top: 2rem;
-  margin-bottom: 1.5rem;
-}
-
 /* Main layout */
 .project-item {
   display: grid;
