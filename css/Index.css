@@ -61,15 +61,20 @@
     margin-bottom: 1rem;
 }
 
-/* .projects {
-    /* margin-left: 10vw;
-    margin-right: 10vw;
-    margin-top: 10vw; */
+.project-item .project-text p.project-year {
+  font-size: 0.6rem;
+  margin-bottom: 16px;
+}
 
-  max-width: 1000px;
-  margin: 4rem auto;
-  padding: 0 1.5rem;
-} */
+.project-item .project-text p.project-author {
+  font-size: 0.75rem;
+  margin-bottom: 16px;
+}
+
+.project-item .project-text p.project-venue {
+  font-size: 0.6rem;
+  margin-bottom: 16px;
+}
 
 
 .project-desc {
