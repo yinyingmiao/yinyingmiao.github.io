@@ -48,34 +48,60 @@
   text-align: justify;
 }
 
+/* -------------------------------------
+   PROJECT SECTION
+-------------------------------------- */
 
-.projects h1{
-    font-size: 1.1rem;
-    font-weight: 700;
-    margin-bottom: 1rem;
+.main-projects {
+  margin-top: 0;
+  padding: 2rem 0;
+  /* border-top: 1px solid #2a2a2a;
+  border-bottom: 1px solid #2a2a2a; */
 }
 
-.projects h2{
-    font-size: 1.1rem;
-    font-weight: 600;
-    margin-bottom: 1rem;
+.project-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-top: 0rem;
+  padding-top: 2rem;
+  margin-bottom: 1.5rem;
 }
 
-p.project-year {
-  font-size: 0.8rem;
-  margin-bottom: 1px;
+/* Main layout */
+.project-item {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+  align-items: start;
 }
 
-p.project-author {
-  font-size: 0.75rem;
-  margin-bottom: 1px;
+/* .project-item {
+  display: flex; 
+  align-items: center;
+  margin-bottom: 1.5rem; 
+  gap: 2rem; 
+  margin-bottom: 3rem;
+} */
+
+.project-venue {
+  font-size: 0.95rem;
+  opacity: 0.9;
 }
 
-p.project-venue {
-  font-size: 0.8rem;
-  margin-bottom: 1px;
+/* Title */
+.project-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0.25rem 0 0.35rem 0;
 }
 
+/* Authors */
+.project-authors {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin-bottom: 0.5rem;
+}
 
 .project-desc {
   font-size: 0.7rem;
@@ -99,13 +125,6 @@ p.project-venue {
   border-radius: 12px;
 }
 
-.project-item {
-  display: flex; 
-  align-items: center;
-  margin-bottom: 1.5rem; 
-  gap: 2rem; 
-  margin-bottom: 3rem;
-}
 
 .project-image {
   flex: 0 0 30%; 
@@ -184,12 +203,6 @@ p.project-venue {
   color: #111;
   border: 1px solid #111;
 }
-
-/* .about-me {
-  max-width: 1000px;
-  margin: 4rem auto;
-  padding: 0 1.5rem;
-} */
 
 .about-me,
 .projects {
