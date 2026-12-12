@@ -6,7 +6,18 @@
   </div>
 
   <div class="project-text">
-    <h2>{{ project.title }}</h2>
+
+    <!-- venue -->
+    <div class="project-venue"> <strong>{{ pub.venue }}</strong> </div>
+
+    <!-- Title -->
+    <div class="project-title">{{ pub.title }}</div>
+
+    <!-- Authors -->
+    <div class="project-authors"> {{ project.authors | replace: "Yinying Miao", "<span class='myy-bold'>Yinying Miao</span>" | raw }} </div>
+
+    
+    <!-- <h2>{{ project.title }}</h2>
     <p class="project-year"> {% if project.year %}{{ project.year }}{% endif %} </p>
     <p class="project-author">   
       {% if project.authors %} 
@@ -17,7 +28,7 @@
       {% if project.venue %}  
       {{ project.venue }}
       {% endif %}
-    </p> 
+    </p>  -->
     
     <!-- {% if project.article %}
       <p class="project-article">Article: {{ project.article }}</p>
