@@ -56,7 +56,7 @@
 }
 
 .projects h2{
-    font-size: 1.1rem;
+    font-size: 0.9rem;
     font-weight: 600;
     margin-bottom: 1rem;
 }
@@ -125,11 +125,11 @@
 }
 
 .project-meta p { /* added */
-  font-size: 0.8rem;
+  font-size: 0.7rem;
 }
 
 .p { /* added */
-  font-size: 0.8rem;
+  font-size: 0.7rem;
 }
 
 .project-links {
